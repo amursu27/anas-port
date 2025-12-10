@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anas Mohamed Mursi — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-default">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Anas Mursi</a>
+      <nav class="main-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-btn" data-theme="theme-default" title="Default"></button>
+        <button class="theme-btn" data-theme="theme-1" title="Cyan"></button>
+        <button class="theme-btn" data-theme="theme-2" title="Purple"></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi — I'm <span class="accent">Anas Mohamed Mursi</span></h1>
+          <p class="lead">Pursuing Information Security at Azerbaijan State Oil and Industry University. I build secure systems, perform vulnerability assessments, and love learning new defensive techniques.</p>
+          <div class="cta">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn btn-outline"> Contact</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="profile-pic">
+            <img src="anas2.jpeg" alt="Anas Mohamed Mursi">
+          </div>
+          <h3 class="name">Anas Mohamed Mursi</h3>
+          <p class="small">Information Security Student</p>
+          <ul class="meta">
+            <li><strong>Location:</strong> Azerbaijan</li>
+            <li><strong>Email:</strong> <a href="mailto:amusi27@gmail.com">amusi27@gmail.com</a></li>
+            <li><strong>Phone:</strong> +994518661962</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About me</h2>
+      <p>I am a passionate information security student focusing on network security, web app security, and ethical hacking. I enjoy participating in CTFs, building secure web apps, and learning new defensive tooling.</p>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <h4>Network Security</h4>
+          <div class="bar"><span style="width:85%"></span></div>
+        </div>
+        <div class="skill">
+          <h4>Web App Security</h4>
+          <div class="bar"><span style="width:80%"></span></div>
+        </div>
+        <div class="skill">
+          <h4>Linux & Scripting</h4>
+          <div class="bar"><span style="width:75%"></span></div>
+        </div>
+        <div class="skill">
+          <h4>Python</h4>
+          <div class="bar"><span style="width:70%"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container projects">
+      <h2>Selected Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Hospital Management (Django)</h3>
+          <p>Backend and REST API for patient & appointment management.</p>
+          <p class="tags">Django · DRF · PostgreSQL</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Sprout Medical (MERN)</h3>
+          <p>Healthcare web app with appointment scheduling and inventory.</p>
+          <p class="tags">React · Node · MongoDB</p>
+        </article>
+
+        <article class="project-card">
+          <h3>CTF Challenges</h3>
+          <p>Reverse engineering and web exploitation tasks for practice.</p>
+          <p class="tags">Forensics · Web Exploits · Crypto</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p>If you'd like to collaborate, send a message or download my resume.</p>
+      <div class="contact-grid">
+        <form class="contact-form" action="#" method="post" onsubmit="alert('Form demo — replace action with your backend.'); return false;">
+          <label>
+            Name
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+
+        <div>
+          <p><strong>Email:</strong> <a href="mailto:amusi27@gmail.com">amusi27@gmail.com</a></p>
+          <p><strong>LinkedIn:</strong> <a href="#">linkedin.com/in/anas muhamed</a></p>
+          <p><strong>GitHub:</strong> <a href="#">github.com/anas</a></p>
+          <a class="btn btn-outline" href="assets/Anas_Mursi_Resume.pdf" download>Download Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p> <span id="year"></span> Anas Mohamed Mursi — Information Security Student</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.querySelectorAll('.theme-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.body.className = btn.dataset.theme;
+      });
+    });
+  </script>
+</body>
+</html>
